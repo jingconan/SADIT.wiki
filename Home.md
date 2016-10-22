@@ -1,6 +1,6 @@
 Welcome to the SADIT wiki!
 
-# Code Review # 
+# Code Review
   We propose to use code review (which is widely used in google) to help improve collaboration among team members. If Alice want to send code review to Bob, the steps are:
 Alice create a pull request, and send the pull request to Bob
 Bob will comment on the pull request
