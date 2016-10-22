@@ -12,3 +12,6 @@ Here is a tutorial of how to create pull request (https://yangsu.github.io/pull-
 
 - https://blog.fullstory.com/what-we-learned-from-google-code-reviews-arent-just-for-catching-bugs-b125a13aa292#.5ebnwn182
 - https://www.kevinlondon.com/2015/05/05/code-review-best-practices.html
+
+# Style Guide
+https://google.github.io/styleguide/pyguide.html
