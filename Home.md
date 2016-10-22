@@ -10,5 +10,5 @@ Alice can merge it and close the branch after got Bob’s LGTM
 
 Here is a tutorial of how to create pull request (https://yangsu.github.io/pull-request-tutorial/). Here are some links of code review: 
 
-https://blog.fullstory.com/what-we-learned-from-google-code-reviews-arent-just-for-catching-bugs-b125a13aa292#.5ebnwn182
-https://www.kevinlondon.com/2015/05/05/code-review-best-practices.html
+- https://blog.fullstory.com/what-we-learned-from-google-code-reviews-arent-just-for-catching-bugs-b125a13aa292#.5ebnwn182
+- https://www.kevinlondon.com/2015/05/05/code-review-best-practices.html
